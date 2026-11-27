@@ -967,7 +967,7 @@
                         <i class="fas fa-phone"></i>
                         <span>Telefon</span>
                     </a>
-                    <a href="https://www.google.com/maps/dir/?api=1&destination=Özel+Adana+Ortadoğu+Hastanesi" target="_blank"
+                    <a href="https://maps.app.goo.gl/Er4oGr4ABpF47xVF8" target="_blank"
                         class="nav-item">
                         <i class="fas fa-location-dot"></i>
                         <span>Konum</span>
@@ -1095,7 +1095,7 @@
 
             navigator.serviceWorker.register('./sw-v3.js').then(reg => {
                 console.log('SW-v3 Registered');
-                
+
                 // Force update check
                 reg.update();
 
